@@ -1,4 +1,4 @@
-import 'package:bookly_app/Features/home/presentation/views/widgets/best_seller_list_view_item.dart';
+import 'package:bookly_app/Features/home/presentation/views/widgets/best_seller_list_view.dart';
 import 'package:bookly_app/Features/home/presentation/views/widgets/custom_app_bar.dart';
 import 'package:bookly_app/Features/home/presentation/views/widgets/custom_list_view.dart';
 import 'package:bookly_app/core/utls/styles.dart';
@@ -24,14 +24,12 @@ class HomeViewBody extends StatelessWidget {
               ),
               Padding(
                 padding: EdgeInsets.only(left: 30.0),
-                child: Text("Best Saller", style: Styles.titleStyle18),
+                child: Text("Best Seller", style: Styles.titleStyle18),
               ),
             ],
           ),
         ),
-        SliverToBoxAdapter(
-          child: BestSellerListView(),
-        )
+        const BestSellerListView()
       ],
     );
   }
